@@ -1,0 +1,12 @@
+{
+  "name": "LastTap",
+  "id": "com.LastTapMNG.LastTap",
+  "version": "1.0.0",
+  "created_date": "2026-12-24",
+  "updated_date": "2026-12-24",
+  "disable": 1,
+  "code": "FULL_IAP",
+  "status": "ONLINE",
+  "url": "",
+  "msg": ""
+}
